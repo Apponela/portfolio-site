@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /portfolio-site/
+Disallow: /portfolio-site/api/
+Sitemap: https://apponela.github.io/portfolio-site/sitemap.xml
