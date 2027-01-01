@@ -17,6 +17,7 @@
 | :--- | :--- |
 | [AuraCases](https://apponela.github.io/portfolio-site/work/auracases/) | `IN DEVELOPMENT` |
 | [RML](https://apponela.github.io/portfolio-site/work/rml/) | `LIVE` |
+| [VANTA](https://apponela.github.io/portfolio-site/work/vanta/) · [Сайт](https://apponela.github.io/vanta/) · [Код](https://github.com/Apponela/vanta) | `LIVE` |
 | [Miette](https://apponela.github.io/portfolio-site/work/miette/) | `CONCEPT` |
 | [Chrome Forms](https://apponela.github.io/portfolio-site/work/forms/) | `IN DEVELOPMENT` |
 
